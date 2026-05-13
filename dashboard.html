@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>数据大盘 - Network Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dashboard-body">
+  <header>
+    <h1>抓包数据大盘</h1>
+    <div class="actions">
+      <button id="btn-refresh" class="btn">刷新数据</button>
+      <button id="btn-clear" class="btn danger">清空数据</button>
+      <button id="btn-export-csv" class="btn primary">导出 CSV</button>
+      <button id="btn-export-json" class="btn primary">导出 JSON</button>
+    </div>
+  </header>
+  
+  <div class="stats-panel">
+    <div class="stat-card">总请求数: <span id="stat-total">0</span></div>
+    <div class="stat-card">成功 (2xx): <span id="stat-2xx">0</span></div>
+    <div class="stat-card">重定向 (3xx): <span id="stat-3xx">0</span></div>
+    <div class="stat-card">错误 (4xx/5xx/0): <span id="stat-error">0</span></div>
+  </div>
+
+  <div class="main-content">
+    <div class="domain-list" id="domain-list">
+      <!-- Domains will be injected here -->
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

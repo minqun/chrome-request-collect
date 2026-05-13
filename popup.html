@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="popup-body">
+  <h3>Network & UA Mocker</h3>
+  
+  <div class="control-group">
+    <label>
+      <input type="checkbox" id="ua-toggle"> 模拟 Webview UA
+    </label>
+  </div>
+  
+  <div class="control-group">
+    <label>
+      <input type="checkbox" id="auto-reload" checked> 开始抓包时自动刷新页面
+    </label>
+  </div>
+
+  <div class="control-group">
+    <button id="btn-record" class="btn primary">开始抓包 (当前Tab)</button>
+    <button id="btn-stop" class="btn danger" style="display:none;">停止抓包</button>
+  </div>
+
+  <div class="control-group">
+    <button id="btn-dashboard" class="btn">查看数据大盘</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
